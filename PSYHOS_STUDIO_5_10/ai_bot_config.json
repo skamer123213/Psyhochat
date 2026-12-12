@@ -1,0 +1,8 @@
+{
+  "api_key": "",
+  "model": "gpt-4o-mini",
+  "endpoint": "https://api.openai.com/v1/chat/completions",
+  "cooldown_seconds": 30,
+  "system_prompt": "Ты дружелюбный помощник в чате Twitch. Отвечай коротко, естественно и без спама.",
+  "accounts": []
+}
